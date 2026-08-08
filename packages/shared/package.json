@@ -1,0 +1,25 @@
+{
+  "name": "@mcp/shared",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared utilities for MCP server packages — errors, logging, auth, and types",
+  "type": "module",
+  "main": "./build/index.js",
+  "types": "./build/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./build/index.js",
+      "types": "./build/index.d.ts"
+    }
+  },
+  "files": ["build"],
+  "scripts": {
+    "build": "tsc --build",
+    "typecheck": "tsc --build --dry",
+    "clean": "rm -rf build *.tsbuildinfo"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "5.8.3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@mcp/servicenow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runnable MCP server skeleton — copy this with scripts/new-server.sh to start a new integration",
+  "type": "module",
+  "bin": {
+    "servicenow": "./build/index.js"
+  },
+  "files": ["build"],
+  "scripts": {
+    "build": "tsc --build && chmod 755 build/index.js",
+    "typecheck": "tsc --build --dry",
+    "clean": "rm -rf build *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@mcp/shared": "workspace:*",
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "5.8.3"
+  }
+}

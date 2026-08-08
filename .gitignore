@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Turborepo cache
+.turbo/
+
+# Environment variables — never commit secrets
+.env
+.env.*
+!.env.example
+
+.bob/mcp.json
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
